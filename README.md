@@ -10,7 +10,7 @@ security issues.
 
 1. Create `.github/workflows/ci.yml` in your project repository.
 2. Trigger on `push` and `pull_request` to `main`.
-3. Set up Python 3.11, install `requirements.txt`, and run `pytest`.
+3. Set up Python 3.15, install `requirements.txt`, and run `pytest`.
    - Tests must mock Firebase/Firestore. CI must not call a real database.
 4. Add a `bandit` scan step and keep the report as a workflow artifact.
 5. Prove the pipeline can fail:
