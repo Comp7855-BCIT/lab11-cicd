@@ -28,7 +28,6 @@ jobs:
       - name: Run tests
         run: |
           pytest tests/ -v --maxfail=1 --disable-warnings
-          pytest tests/ --cov=utils --cov=blueprints --cov=decorators --cov-report=term-missing
 
       - name: Security scan (bandit)
         run: |

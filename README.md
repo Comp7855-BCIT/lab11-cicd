@@ -28,5 +28,10 @@ security issues.
 - [ ] A failing PR was rejected and documented with a screenshot
 - [ ] `main` is green before the final demo
 
-`example-ci.yml` is a starting point — copy it to
-`.github/workflows/ci.yml` in your project repo and adapt it as needed.
+## Files in this starter repo
+
+- `example-ci.yml` — starting workflow; copy it to
+  `.github/workflows/ci.yml` in your project repo and adapt it as needed.
+- `demo_project/` — optional tiny sandbox (`calculator.py` + passing pytest
+  tests) if you want to try the workflow before touching your project repo.
+  Run `pytest tests -q` from inside `demo_project/` to verify it locally.
